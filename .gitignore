@@ -1,0 +1,19 @@
+# Secrets et environnements
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Fichiers temporaires d'Office
+~$*
+
+# Données et journaux (chaque projet a aussi son propre .gitignore)
+**/logs/
+Project-2-gamescope-ia/data/
+Project-2-gamescope-ia/benchmark/results/predictions/
+Project-2-gamescope-ia/benchmark/results/emissions.csv
+
+# Chaque projet a son propre dépôt GitHub
+Project-1-gamescope/
+Project-2-gamescope-ia/
